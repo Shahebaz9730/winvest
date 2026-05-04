@@ -1,0 +1,3048 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <title>Winvest Capitals</title>
+        <link rel="icon" type="image/png" alt="winvestcapitals" href="image/Winvest_logo.png">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="" name="keywords">
+        <meta content="" name="description">
+
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet"> 
+
+        <!-- Icon Font Stylesheet -->
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+        <!-- Libraries Stylesheet -->
+        <link rel="stylesheet" href="lib/animate/animate.min.css"/>
+        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+        <!-- Customized Bootstrap Stylesheet -->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Template Stylesheet -->
+        <link href="css/style.css" rel="stylesheet">
+
+                <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="style.css">
+
+    </head>
+
+    <body>
+
+        <!-- Spinner Start -->
+        <!-- <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            </div>
+        </div> -->
+        <!-- Spinner End -->
+
+        
+        
+
+        <!-- Navbar & Hero Start -->
+
+        <!-- Navbar -->
+    <div id="navbar"></div>
+
+    <script>
+      fetch("navbar2.html")
+        .then((res) => res.text())
+        .then((data) => {
+          document.getElementById("navbar").innerHTML = data;
+          setActiveNav(); // 👈 important
+        });
+    </script>
+    <script src="poc.js"></script>
+      
+<script>
+function setActiveNav() {
+    let currentPage = window.location.pathname.split("/").pop();
+
+    if (currentPage === "") {
+        currentPage = "index.html";
+    }
+
+    let links = document.querySelectorAll(".nav-link");
+
+    links.forEach(link => {
+        let linkPage = link.getAttribute("href");
+
+        if (linkPage === currentPage) {
+            link.classList.add("active");
+        }
+    });
+}
+</script>
+
+
+
+
+<!-- ===== Updated Hero Section ===== -->
+<section class="hero-ultra" data-aos="fade-up" data-aos-duration="1200">
+
+    <div class="hero-grid"></div>
+
+    <div class="container">
+
+        <div class="hero-wrap">
+
+            <!-- LEFT CONTENT -->
+            <div class="hero-left" data-aos="fade-up" data-aos-delay="100">
+
+                <span class="hero-badge" data-aos="fade-up" data-aos-delay="150">
+                    <i class="fas fa-shield-check"></i> SEBI Registered Research Analyst
+                </span>
+
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="250">
+                    Smart Research For <br>
+                    <span class="typing-text"></span>
+                </h1>
+
+                <p class="hero-text" data-aos="fade-up" data-aos-delay="350">
+                    Trusted stock market research, strategic portfolio guidance 
+                    and wealth focused solutions designed for long-term growth.
+                </p>
+
+                <div class="hero-reg" data-aos="fade-up" data-aos-delay="450">
+                    Registration No :
+                    <strong>INH000025124</strong>
+                </div>
+
+                <div class="hero-btns" data-aos="fade-up" data-aos-delay="550">
+                    <a href="#plane" class="hero-btn dark-btn">Explore Plans</a>
+                    <a href="contact.html#formcontact" class="hero-btn light-btn">Contact Us</a>
+                </div>
+
+                <div class="hero-stats">
+
+                    <div class="stat-box" data-aos="fade-up" data-aos-delay="650">
+                        <h4>Trusted</h4>
+                        <span>Research Support</span>
+                    </div>
+
+                    <div class="stat-box" data-aos="fade-up" data-aos-delay="750">
+                        <h4>Daily</h4>
+                        <span>Market Insights</span>
+                    </div>
+
+                    <div class="stat-box" data-aos="fade-up" data-aos-delay="850">
+                        <h4>Fast</h4>
+                        <span>Client Assistance</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="hero-right">
+
+                <div class="hero-card floating-card one" data-aos="fade-up" data-aos-delay="300">
+                    <small>Expert Guidance</small>
+                    <strong>Growth Focused</strong>
+                </div>
+
+                <div class="hero-card floating-card two" data-aos="fade-up" data-aos-delay="500">
+                    <small>Premium Support</small>
+                    <strong>Quick Response</strong>
+                </div>
+
+                <div class="hero-card floating-card three" data-aos="fade-up" data-aos-delay="700">
+                    <small>Market Research</small>
+                    <strong>Smart Strategy</strong>
+                </div>
+
+                <div class="circle-glow"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<style>
+
+    /* TITLE */
+.hero-title{
+font-size:78px;
+font-weight:900;
+line-height:1.02;
+color:#111;
+margin-bottom:24px;
+letter-spacing:-3px;
+min-height:170px;
+}
+
+.typing-text{
+display:inline-block;
+/* width:430px; */
+height:90px;
+white-space:nowrap;
+overflow:hidden;
+vertical-align:top;
+border-right:3px solid #111;
+font-size:70px;
+background:linear-gradient(90deg,#111,#555,#999);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:blink .7s infinite;
+}
+
+@keyframes blink{
+50%{border-color:transparent;}
+}
+
+/* SECTION */
+.hero-ultra{
+position:relative;
+background:#ffffff;
+padding:110px 0 90px;
+overflow:hidden;
+}
+
+/* GRID BG */
+.hero-grid{
+position:absolute;
+inset:0;
+background-image:
+linear-gradient(rgba(0,0,0,.04) 1px, transparent 1px),
+linear-gradient(90deg, rgba(0,0,0,.04) 1px, transparent 1px);
+background-size:45px 45px;
+opacity:.8;
+}
+
+/* WRAP */
+.hero-wrap{
+position:relative;
+z-index:2;
+display:grid;
+grid-template-columns:1.35fr .65fr;   /* LEFT SIDE BIGGER */
+gap:45px;
+align-items:center;
+}
+
+/* BADGE */
+.hero-badge{
+display:inline-flex;
+align-items:center;
+gap:10px;
+padding:10px 18px;
+background:#111;
+color:#fff;
+border-radius:50px;
+font-size:14px;
+font-weight:700;
+margin-bottom:18px;   /* reduced space below badge */
+}
+
+/* TITLE */
+.hero-title{
+font-size:78px;
+font-weight:900;
+line-height:1.02;
+color:#111;
+margin-bottom:24px;
+letter-spacing:-3px;
+}
+
+.hero-title span{
+    background:linear-gradient(90deg,#22c55e,#38bdf8,#a855f7);
+/* background:linear-gradient(90deg,#111,#555,#999); */
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+/* TEXT */
+.hero-text{
+font-size:21px !important;
+line-height:1.8;
+color:#555;
+max-width:720px;
+margin-bottom:28px;
+}
+
+/* REG */
+.hero-reg{
+font-size:22px;
+color:#222;
+margin-bottom:15px;
+}
+
+.hero-reg strong{
+font-weight:900;
+}
+
+/* BUTTONS */
+.hero-btns{
+display:flex;
+gap:18px;
+/* flex-wrap:wrap; */
+margin-bottom:30px;
+}
+
+.hero-btn{
+padding:16px 34px;
+border-radius:14px;
+font-weight:700;
+text-decoration:none;
+transition:.3s;
+font-size:17px;
+}
+
+.dark-btn{
+background:#111;
+color:#fff;
+}
+
+.light-btn{
+border:1px solid #111;
+color:#111;
+background:#fff;
+}
+
+/* STATS */
+.hero-stats{
+display:flex;
+gap:18px;
+flex-wrap:wrap;
+}
+
+.stat-box{
+padding:20px 26px;
+border:1px solid #eee;
+border-radius:18px;
+background:#fff;
+min-width:150px;
+box-shadow:0 10px 30px rgba(0,0,0,.05);
+}
+
+.stat-box h4{
+font-size:24px;
+font-weight:900;
+margin:0;
+color:#111;
+}
+
+.stat-box span{
+font-size:14px;
+color:#666;
+}
+
+/* RIGHT */
+.hero-right{
+position:relative;
+min-height:500px;
+}
+
+/* FLOATING BOX */
+.floating-card{
+position:absolute;
+padding:24px 28px;
+background:#fff;
+border-radius:22px;
+border:1px solid #eee;
+box-shadow:0 20px 45px rgba(0,0,0,.08);
+animation:floatY 3s ease-in-out infinite;
+}
+
+.floating-card small{
+display:block;
+font-size:13px;
+color:#777;
+margin-bottom:8px;
+}
+
+.floating-card strong{
+font-size:24px;
+font-weight:900;
+color:#111;
+line-height:1.3;
+}
+
+.floating-card.one{
+top:40px;
+right:40px;
+}
+
+.floating-card.two{
+top:220px;
+left:10px;
+animation-delay:1s;
+}
+
+.floating-card.three{
+bottom:40px;
+right:60px;
+animation-delay:2s;
+}
+
+/* GLOW */
+.circle-glow{
+position:absolute;
+width:300px;
+height:300px;
+background:radial-gradient(circle, rgba(0,0,0,.12), transparent 70%);
+right:90px;
+top:120px;
+border-radius:50%;
+filter:blur(10px);
+}
+
+/* FLOAT */
+@keyframes floatY{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-12px);}
+}
+
+/* mobile ke andr */
+/* ---------- MOBILE LARGE ---------- */
+@media (max-width:767px){
+.hero-badge{
+    margin-top: 10px;
+}
+    .hero-wrap{
+position:relative;
+z-index:2;
+display:flex;
+/* grid-template-columns:1.35fr .65fr;   LEFT SIDE BIGGER */
+gap:45px;
+align-items:center;
+flex-wrap: wrap;
+}
+.hero-left{
+    text-align: center;
+}
+
+.hero-ultra{
+padding:110px 0 55px;
+}
+
+.hero-grid{
+background-size:32px 32px;
+}
+
+.hero-title{
+font-size:38px;
+line-height:1.15;
+min-height: 80px;
+}
+
+.typing-text{
+font-size:34px;
+height:42px;
+max-width:100%;
+}
+
+.hero-text{
+font-size:15px !important;
+line-height:1.7;
+max-width:100%;
+}
+
+.hero-reg{
+font-size:16px;
+}
+
+.hero-btns{
+gap:12px;
+width:100%;
+}
+
+.hero-btn{
+width:100%;
+padding:14px 18px;
+font-size:15px;
+text-align:center;
+}
+
+.hero-stats{
+    display: flex;
+    flex-wrap: nowrap;
+    text-align: center;
+/* display:grid; */
+/* grid-templat
+e-columns:1fr; */
+gap:7px;
+width:100%;
+}
+
+.stat-box{
+width:100%;
+padding:18px;
+border-radius:16px;
+min-width: 100px;
+line-height: normal;
+}
+
+.stat-box h4{
+font-size:18px;
+}
+
+.hero-right{
+min-height:auto;
+margin-top:0px;
+/* display: none; */
+display: flex;
+gap: 10px;
+        /* overflow-x: auto;   scroll if needed */
+        padding:  0;
+}
+
+.floating-card{
+        position: static !important;  /* remove absolute */
+        min-width: auto;
+        /* flex: 0 0 auto; */
+        padding: 11px;
+    }
+.floating-card small{
+font-size:12px;
+margin-bottom: 1px;
+}
+
+.floating-card strong{
+font-size:14px;
+font-weight: 800s;
+}
+
+.floating-card.one,.floating-card.two,.floating-card.three{
+max-height: auto;
+text-align: center;
+}
+
+
+.circle-glow{
+width:220px;
+height:220px;
+top:45px;
+}
+
+}
+
+
+/* ---------- SMALL MOBILE ---------- */
+/* @media (max-width:480px){
+
+.hero-ultra{
+padding:60px 0 50px;
+}
+
+.hero-badge{
+font-size:11px;
+padding:9px 14px;
+gap:8px;
+}
+
+.hero-title{
+font-size:34px;
+}
+
+.typing-text{
+font-size:28px;
+height:36px;
+}
+
+.hero-text{
+font-size:14px !important;
+}
+
+.hero-reg{
+font-size:15px;
+}
+
+.hero-right{
+min-height:260px;
+}
+
+.floating-card{
+max-width:180px;
+padding:12px 14px;
+}
+
+.floating-card strong{
+font-size:14px;
+line-height:1.4;
+}
+
+.floating-card.one{
+right:0;
+}
+
+.floating-card.two{
+left:0;
+top:95px;
+}
+
+.floating-card.three{
+right:5px;
+bottom:0;
+}
+
+.circle-glow{
+width:180px;
+height:180px;
+}
+
+} */
+
+
+
+</style>
+
+<script>
+const words = [
+"Serious Investors",
+"Smart Traders",
+"Wealth Creators",
+"Growth Seekers"
+];
+
+let i = 0;
+let j = 0;
+let currentWord = "";
+let isDeleting = false;
+const typingText = document.querySelector(".typing-text");
+
+function typeEffect(){
+
+currentWord = words[i];
+
+if(isDeleting){
+typingText.textContent = currentWord.substring(0, j--);
+}else{
+typingText.textContent = currentWord.substring(0, j++);
+}
+
+let speed = isDeleting ? 60 : 110;
+
+if(!isDeleting && j === currentWord.length + 1){
+speed = 1500;
+isDeleting = true;
+}
+
+if(isDeleting && j === 0){
+isDeleting = false;
+i++;
+if(i === words.length){ i = 0; }
+speed = 300;
+}
+
+setTimeout(typeEffect, speed);
+}
+
+typeEffect();
+</script>
+
+        <!-- Risk Disclaimer Marquee -->
+<section class="risk-strip">
+    <div class="risk-track">
+
+        <span>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            ⚠ Investment in securities market are subject to market risks.
+            Read all the related documents carefully before investing.
+        </span>
+
+        <span>
+           We DO NOT provide any assurance or guarantee of profit or returns with any of our services.
+        </span>
+
+        <span>
+      ✔ SEBI Registered RA | ✔ Trusted Guidance | ⚠ Market Risk Applies | 📞 Contact Today
+        </span>
+
+        <span>
+            ⚠ Investment in securities market are subject to market risks.
+            Read all the related documents carefully before investing.
+        </span>
+
+    </div>
+</section>
+
+
+<style>
+.risk-strip{
+    width:100%;
+    background: var(--bs-secondary);
+    padding:14px 0;
+    overflow:hidden;
+    position:relative;
+    border-top:2px solid var(--bs-primary);
+    border-bottom:2px solid var(--bs-primary);
+}
+
+.risk-track{
+    display:flex;
+    width:max-content;
+    animation: scrollRisk 28s linear infinite;
+}
+
+.risk-track span{
+    color:#fff;
+    font-size:15px;
+    font-weight:600;
+    letter-spacing:.3px;
+    padding-right:80px;
+    white-space:nowrap;
+}
+
+.risk-strip:hover .risk-track{
+    animation-play-state:paused;
+}
+
+@keyframes scrollRisk{
+    0%{
+        transform:translateX(0);
+    }
+    100%{
+        transform:translateX(-50%);
+    }
+}
+
+/* Mobile */
+@media(max-width:768px){
+    .risk-track span{
+        font-size:13px;
+        padding-right:50px;
+    }
+}
+</style>
+
+
+<!-- Modern About Section Start -->
+<section class="about-modern py-5" data-aos="fade-up" data-aos-duration="1200">
+    <div class="container py-lg-5">
+
+        <div class="about-center-wrap">
+
+            <span class="about-badge" data-aos="fade-up" data-aos-delay="100">About Us</span>
+
+            <h2 class="about-title mt-4" data-aos="fade-up" data-aos-delay="200">
+                Smart Research Checked By <span>Real Market</span>
+            </h2>
+
+            <p class="about-text mt-4" data-aos="fade-up" data-aos-delay="300">
+                We help investors make better financial decisions with expert stock
+                research, practical guidance, and proven strategies designed for
+                wealth creation and long-term growth.
+            </p>
+
+            <!-- Features -->
+            <div class="about-features mt-5">
+
+                <div class="about-box" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fas fa-chart-line"></i>
+                    <div>
+                        <h5>Research Driven</h5>
+                        <p>Strong analysis with actionable insights.</p>
+                    </div>
+                </div>
+
+                <div class="about-box" data-aos="fade-up" data-aos-delay="500">
+                    <i class="fas fa-shield-alt"></i>
+                    <div>
+                        <h5>Trusted Advisory</h5>
+                        <p>SEBI compliant and transparent guidance.</p>
+                    </div>
+                </div>
+
+                <div class="about-box" data-aos="fade-up" data-aos-delay="600">
+                    <i class="fas fa-bolt"></i>
+                    <div>
+                        <h5>Growth Focused</h5>
+                        <p>Strategies designed for better returns.</p>
+                    </div>
+                </div>
+
+                <div class="about-box" data-aos="fade-up" data-aos-delay="700">
+                    <i class="fas fa-headset"></i>
+                    <div>
+                        <h5>Quick Support</h5>
+                        <p>Reliable help whenever you need.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- Modern About Section End -->
+
+<style>
+
+/* ABOUT SECTION */
+.about-modern{
+position:relative;
+background:#fff;
+overflow:hidden;
+}
+
+.about-modern::before{
+content:'';
+position:absolute;
+inset:0;
+background-image:
+linear-gradient(rgba(0,0,0,.03) 1px, transparent 1px),
+linear-gradient(90deg,rgba(0,0,0,.03) 1px, transparent 1px);
+background-size:42px 42px;
+opacity:.6;
+}
+
+/* CENTER WRAP */
+.about-center-wrap{
+max-width:1100px;
+margin:auto;
+text-align:center;
+position:relative;
+z-index:2;
+}
+
+/* CONTENT */
+.about-badge{
+display:inline-block;
+padding:10px 20px;
+border-radius:50px;
+background:#111;
+color:#fff;
+font-size:14px;
+font-weight:700;
+}
+
+.about-title{
+font-size:53px;
+font-weight:800;
+line-height:1.08;
+letter-spacing:-2px;
+color:#111;
+}
+
+.about-title span{
+font-size:50px;
+background:linear-gradient(90deg,#22c55e,#38bdf8,#a855f7);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.about-text{
+font-size:19px;
+line-height:1.9;
+color:#666;
+max-width:800px;
+margin:auto;
+}
+
+/* FEATURES */
+.about-features{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:18px;
+text-align:left;
+}
+
+.about-box{
+display:flex;
+gap:15px;
+padding:22px;
+background:#fff;
+border:1px solid #eee;
+border-radius:20px;
+transition:.3s;
+box-shadow:0 15px 35px rgba(0,0,0,.04);
+}
+
+.about-box:hover{
+transform:translateY(-6px);
+}
+
+.about-box i{
+width:52px;
+height:52px;
+border-radius:14px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:18px;
+flex-shrink:0;
+color:#fff;
+background:linear-gradient(135deg,#22c55e,#38bdf8,#a855f7);
+}
+
+.about-box h5{
+font-size:18px;
+font-weight:700;
+margin-bottom:6px;
+color:#111;
+}
+
+.about-box p{
+margin:0;
+font-size:14px;
+color:#777;
+line-height:1.7;
+}
+
+/* RESPONSIVE */
+@media(max-width:991px){
+
+.about-title{
+font-size:42px;
+}
+
+.about-features{
+grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:576px){
+
+.about-title{
+font-size:32px;
+letter-spacing:-1px;
+}
+
+.about-text{
+font-size:16px;
+line-height:1.8;
+}
+
+.about-box{
+padding:18px;
+}
+
+}
+
+</style>
+
+        <!-- ================================= -->
+<!-- Winvest Capitals Pricing Section -->
+<!-- ================================= -->
+<!-- PRICING AUTO SCROLL CAROUSEL START -->
+<section class="pricing-ultra py-5" id="plane">
+    <div class="container py-lg-5">
+
+        <!-- Heading -->
+        <div class="text-center pricing-head mb-5">
+
+            <span class="pricing-badge">Our Packages</span>
+
+            <h2 class="pricing-title mt-4">
+                Choose Your Investment Plan
+            </h2>
+
+            <p class="pricing-subtitle">
+                Professional research plans designed for traders,
+                investors and long-term wealth creators.
+            </p>
+
+        </div>
+
+        <!-- Slider Wrapper -->
+        <div class="pricing-wrap">
+
+            <!-- Fade Side -->
+            <div class="fade-left"></div>
+            <div class="fade-right"></div>
+
+            <button class="slide-btn slide-prev" id="slidePrev">
+    <i class="fas fa-chevron-left"></i>
+</button>
+
+<button class="slide-btn slide-next" id="slideNext">
+    <i class="fas fa-chevron-right"></i>
+</button>
+
+            <!-- Slider -->
+            <div class="pricing-slider" id="pricingSlider">
+
+                <div class="plan-card" style="border: none;background: none; box-shadow: none;">
+                    <!-- <div class="plan-icon"><i class="fas fa-gift"></i></div> -->
+                    <!-- <h3>Free Trial</h3> -->
+                    <!-- <p class="plan-mini">10 Days Complimentary Access</p>
+                    <div class="price-row">
+                        <span class="new-price">₹299</span>
+                        <span class="old-price">₹1,500</span>
+                    </div>
+                    <ul>
+                        <li>10 Days Access</li>
+                        <li>Equity + Index Premium</li>
+                        <li>Research Alerts</li>
+                        <li>Basic Support</li>
+                    </ul> -->
+                    <!-- <a href="https://winvestcapitals.revlu.in/tg/d10fec8d842a2a33" class="btn-plan-modern">Get Started</a> -->
+                </div>
+
+                <!-- Card -->
+                <div class="plan-card active-center">
+                    <div class="plan-icon"><i class="fas fa-gift"></i></div>
+                    <h3>Free Trial</h3>
+                    <p class="plan-mini">10 Days Complimentary Access</p>
+                    <div class="price-row">
+                        <span class="new-price">₹299</span>
+                        <span class="old-price">₹1,500</span>
+                    </div>
+                    <ul>
+                        <li>10 Days Access</li>
+                        <li>Equity + Index Premium</li>
+                        <li>Research Alerts</li>
+                        <li>Basic Support</li>
+                    </ul>
+                    <a href="https://winvestcapitals.revlu.in/tg/d10fec8d842a2a33" class="btn-plan-modern">Get Started</a>
+                </div>
+
+                <!-- Card -->
+                <div class="plan-card featured-card">
+                    <span class="top-label">Most Popular</span>
+                    <div class="plan-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Equity Premium</h3>
+                    <p class="plan-mini">Short Term • Weekly Alerts</p>
+                    <div class="price-row">
+                        <span class="new-price">₹1,500</span>
+                        <span class="old-price">₹4,500</span>
+                    </div>
+                    <ul>
+                        <li>3-6 Equity Calls Weekly</li>
+                        <li>Targets + Stoploss</li>
+                        <li>Priority Updates</li>
+                        <li>Research Support</li>
+                    </ul>
+                    <a href="https://winvestcapitals.revlu.in/tg/62927fd5d72426c5" class="btn-plan-modern">Buy Now</a>
+                </div>
+
+                <!-- Card -->
+                <div class="plan-card">
+                    <div class="plan-icon"><i class="fas fa-chart-bar"></i></div>
+                    <h3>Index Options</h3>
+                    <p class="plan-mini">Daily Premium Alerts</p>
+                    <div class="price-row">
+                        <span class="new-price">₹2,000</span>
+                        <span class="old-price">₹4,500</span>
+                    </div>
+                    <ul>
+                        <li>1-3 Alerts Daily</li>
+                        <li>Nifty / Banknifty Focus</li>
+                        <li>Target + Stoploss</li>
+                        <li>Support Included</li>
+                    </ul>
+                    <a href="https://winvestcapitals.revlu.in/tg/73daf7bb83bb3c8f" class="btn-plan-modern">Buy Now</a>
+                </div>
+
+                <!-- Card -->
+                <div class="plan-card">
+                    <div class="plan-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3>Combo Plan</h3>
+                    <p class="plan-mini">Equity + Index Options</p>
+                    <div class="price-row">
+                        <span class="new-price">₹3,000</span>
+                        <span class="old-price">₹7,500</span>
+                    </div>
+                    <ul>
+                        <li>All Equity Premium Access</li>
+                        <li>All Index Premium Access</li>
+                        <li>Best Combo Savings</li>
+                        <li>Dedicated Support</li>
+                    </ul>
+                    <a href="https://winvestcapitals.revlu.in/tg/bcbaf3b0d86f7819" class="btn-plan-modern">Buy Now</a>
+                </div>
+
+                <!-- Card -->
+                <div class="plan-card featured-card">
+                    <span class="top-label">Premium</span>
+                    <div class="plan-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3>Value & Momentum</h3>
+                    <p class="plan-mini">15-20 Curated Stocks Basket</p>
+                    <div class="price-row">
+                        <span class="new-price">₹6,000</span>
+                        <span class="old-price">₹12,000</span>
+                    </div>
+                    <ul>
+                        <li>Monthly Rebalancing</li>
+                        <li>Value + Momentum</li>
+                        <li>Min ₹54,704</li>
+                        <li>Premium Support</li>
+                    </ul>
+                    <a href="https://winvestcapitals.revlu.in/tg/534d5b987bf9b121" class="btn-plan-modern">Invest Now</a>
+                </div>
+
+                <div class="plan-card" style="border: none;background: none; box-shadow: none;">
+                    <!-- <div class="plan-icon"><i class="fas fa-gift"></i></div> -->
+                    <!-- <h3>Free Trial</h3> -->
+                    <!-- <p class="plan-mini">10 Days Complimentary Access</p>
+                    <div class="price-row">
+                        <span class="new-price">₹299</span>
+                        <span class="old-price">₹1,500</span>
+                    </div>
+                    <ul>
+                        <li>10 Days Access</li>
+                        <li>Equity + Index Premium</li>
+                        <li>Research Alerts</li>
+                        <li>Basic Support</li>
+                    </ul> -->
+                    <!-- <a href="https://winvestcapitals.revlu.in/tg/d10fec8d842a2a33" class="btn-plan-modern">Get Started</a> -->
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<style>
+
+/* SECTION */
+/* ये CSS existing CSS में नीचे add करो */
+
+.slide-btn{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+width:52px;
+height:52px;
+border:none;
+border-radius:50%;
+background:#fff;
+color:#111;
+font-size:18px;
+cursor:pointer;
+z-index:20;
+display:flex;
+align-items:center;
+justify-content:center;
+box-shadow:0 10px 30px rgba(0,0,0,.25);
+transition:.3s;
+}
+
+.slide-btn:hover{
+transform:translateY(-50%) scale(1.08);
+background:#f1f1f1;
+}
+
+.slide-prev{
+left:25px;
+}
+
+.slide-next{
+right:25px;
+}
+
+@media(max-width:576px){
+.slide-btn{
+width:42px;
+height:42px;
+font-size:14px;
+}
+
+.slide-prev{
+left:8px;
+}
+
+.slide-next{
+right:8px;
+}
+}
+
+
+.pricing-ultra{
+background:#0d0d0d;
+position:relative;
+overflow:hidden;
+}
+
+.pricing-ultra::before{
+content:'';
+position:absolute;
+inset:0;
+background-image:
+linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+linear-gradient(90deg,rgba(255,255,255,.03) 1px, transparent 1px);
+background-size:42px 42px;
+}
+
+/* HEADING */
+.pricing-head{
+position:relative;
+z-index:5;
+}
+
+.pricing-badge{
+padding:10px 18px;
+border-radius:50px;
+background:#fff;
+color:#111;
+font-size:14px;
+font-weight:700;
+}
+
+.pricing-title{
+font-size:60px;
+font-weight:800;
+color:#fff;
+letter-spacing:-2px;
+}
+
+.pricing-subtitle{
+font-size:18px;
+color:#bcbcbc;
+max-width:700px;
+margin:auto;
+}
+
+/* WRAP */
+.pricing-wrap{
+position:relative;
+z-index:5;
+}
+
+/* FADE SIDE */
+.fade-left,
+.fade-right{
+position:absolute;
+top:0;
+width:130px;
+height:100%;
+z-index:8;
+pointer-events:none;
+}
+
+.fade-left{
+left:0;
+background:linear-gradient(to right,#0d0d0d,transparent);
+}
+
+.fade-right{
+right:0;
+background:linear-gradient(to left,#0d0d0d,transparent);
+}
+
+/* SLIDER */
+.pricing-slider{
+display:flex;
+gap:28px;
+overflow-x:auto;
+scroll-behavior:smooth;
+padding:30px 120px 50px;
+scrollbar-width:none;
+}
+
+.pricing-slider::-webkit-scrollbar{
+display:none;
+}
+
+/* CARD */
+.plan-card{
+position:relative;
+min-width:370px;
+max-width:370px;
+background:#111;
+border:1px solid rgba(255,255,255,.08);
+border-radius:28px;
+padding:35px;
+transition:.45s ease;
+transform:scale(.82);
+opacity:.45;
+filter:blur(1px);
+box-shadow:0 20px 40px rgba(0,0,0,.35);
+}
+
+.plan-card.active-center{
+transform:scale(1);
+opacity:1;
+filter:none;
+border-color:#fff;
+box-shadow:0 25px 70px rgba(255,255,255,.08);
+}
+
+/* HOVER */
+.plan-card:hover{
+transform:translateY(-8px) scale(.96);
+opacity:1;
+filter:none;
+}
+
+/* FEATURED */
+.featured-card{
+border-color:#fff;
+}
+
+.top-label{
+position:absolute;
+top:-13px;
+left:50%;
+transform:translateX(-50%);
+padding:7px 16px;
+border-radius:40px;
+background:#fff;
+color:#111;
+font-size:12px;
+font-weight:700;
+}
+
+/* ICON */
+.plan-icon{
+width:72px;
+height:72px;
+border-radius:20px;
+background:#fff;
+color:#111;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:26px;
+margin-bottom:22px;
+}
+
+/* TEXT */
+.plan-card h3{
+font-size:28px;
+font-weight:800;
+color:#fff;
+margin-bottom:8px;
+}
+
+.plan-mini{
+font-size:15px;
+color:#bdbdbd;
+margin-bottom:22px;
+}
+
+/* PRICE */
+.price-row{
+display:flex;
+align-items:end;
+gap:10px;
+margin-bottom:20px;
+}
+
+.new-price{
+font-size:46px;
+font-weight:800;
+color:#fff;
+line-height:1;
+}
+
+.old-price{
+font-size:15px;
+color:#777;
+text-decoration:line-through;
+margin-bottom:6px;
+}
+
+/* LIST */
+.plan-card ul{
+list-style:none;
+padding:0;
+margin:0 0 25px;
+}
+
+.plan-card ul li{
+padding-left:24px;
+position:relative;
+margin-bottom:12px;
+color:#e6e6e6;
+font-size:15px;
+}
+
+.plan-card ul li::before{
+content:"✓";
+position:absolute;
+left:0;
+font-weight:800;
+color:#fff;
+}
+
+/* BUTTON */
+.btn-plan-modern{
+display:block;
+text-align:center;
+padding:15px;
+border-radius:14px;
+background:#fff;
+color:#111;
+font-weight:700;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn-plan-modern:hover{
+background:#ececec;
+transform:translateY(-3px);
+}
+
+/* MOBILE */
+@media(max-width:576px){
+
+.pricing-title{
+font-size:34px;
+}
+
+.pricing-slider{
+padding:20px 20px 40px;
+gap:18px;
+}
+
+.fade-left,
+.fade-right{
+display:none;
+}
+
+.plan-card{
+min-width:290px;
+max-width:290px;
+padding:24px;
+}
+
+.new-price{
+font-size:36px;
+}
+
+.plan-card h3{
+font-size:22px;
+}
+
+}
+
+</style>
+
+
+<!-- SIRF JS replace karo, baki HTML/CSS same rakho -->
+
+<!-- PURA JS replace karo -->
+
+<script>
+const slider = document.getElementById("pricingSlider");
+const cards = document.querySelectorAll(".plan-card");
+const prevBtn = document.getElementById("slidePrev");
+const nextBtn = document.getElementById("slideNext");
+
+/* empty cards ignore */
+const realCards = [...cards].filter(card => {
+return card.querySelector("h3");
+});
+
+let currentIndex = 0;
+
+/* responsive step */
+function getStep(){
+return window.innerWidth <= 576 ? 308 : 398;
+}
+
+/* active center effect */
+function centerCardEffect(){
+const sliderCenter = slider.scrollLeft + slider.offsetWidth / 2;
+
+cards.forEach(card => {
+const cardCenter = card.offsetLeft + card.offsetWidth / 2;
+const diff = Math.abs(sliderCenter - cardCenter);
+
+if(diff < card.offsetWidth / 2){
+card.classList.add("active-center");
+}else{
+card.classList.remove("active-center");
+}
+});
+}
+
+/* exact card center */
+function goToCard(index, smooth = true){
+const card = realCards[index];
+if(!card) return;
+
+const left =
+card.offsetLeft - (slider.offsetWidth / 2) + (card.offsetWidth / 2);
+
+slider.scrollTo({
+left: left,
+behavior: smooth ? "smooth" : "auto"
+});
+
+currentIndex = index;
+setTimeout(centerCardEffect, 400);
+}
+
+/* start first card */
+window.addEventListener("load", () => {
+goToCard(0, false);
+});
+
+window.addEventListener("resize", () => {
+goToCard(currentIndex, false);
+});
+
+slider.addEventListener("scroll", centerCardEffect);
+
+/* auto next */
+function nextSlide(){
+currentIndex++;
+
+if(currentIndex >= realCards.length){
+currentIndex = 0;
+}
+
+goToCard(currentIndex, true);
+}
+
+let auto = setInterval(nextSlide, 3000);
+
+/* buttons */
+nextBtn.addEventListener("click", () => {
+clearInterval(auto);
+nextSlide();
+auto = setInterval(nextSlide, 3000);
+});
+
+prevBtn.addEventListener("click", () => {
+clearInterval(auto);
+
+currentIndex--;
+if(currentIndex < 0){
+currentIndex = realCards.length - 1;
+}
+
+goToCard(currentIndex, true);
+auto = setInterval(nextSlide, 3000);
+});
+
+/* pause hover/touch */
+slider.addEventListener("mouseenter", () => clearInterval(auto));
+slider.addEventListener("mouseleave", () => {
+auto = setInterval(nextSlide, 3000);
+});
+
+slider.addEventListener("touchstart", () => clearInterval(auto));
+slider.addEventListener("touchend", () => {
+auto = setInterval(nextSlide, 3000);
+});
+</script>
+
+<!-- COMPLAINT SECTION START -->
+<section class="complaint-modern py-5" id="complaint">
+
+    <!-- Animated Dot Background -->
+    <div class="dot-grid"></div>
+
+    <div class="container position-relative">
+
+        <!-- Heading -->
+        <div class="text-center mb-5 mb-sm-1">
+
+            <span class="complaint-badge">Investor Transparency</span>
+
+            <h2 class="complaint-title mt-4">
+                Number Of Client Complaints
+            </h2>
+
+            <p class="complaint-subtitle">
+                Data of the month ending <strong>April, 2026</strong><br>
+                <small>(Updated on 5th of every month)</small>
+            </p>
+
+        </div>
+
+
+        <!-- Table Box -->
+        <div class="complaint-box">
+
+            <div class="table-responsive">
+
+                <table class="table complaint-table">
+
+                    <thead>
+                        <tr>
+                            <th>Sr.</th>
+                            <th>Received From</th>
+                            <th>Pending Last Month</th>
+                            <th>Received</th>
+                            <th>Resolved</th>
+                            <th>Total Pending</th>
+                            <th>Pending >3 Months</th>
+                            <th>Avg Time</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>1</td>
+                            <td>Directly from Investors</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0 Days</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>SEBI (SCORES)</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0 Days</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Other Sources</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0 Days</td>
+                        </tr>
+
+                    </tbody>
+
+                    <!-- LIGHT GRAND TOTAL -->
+                    <tfoot>
+                        <tr>
+                            <th colspan="2">Grand Total</th>
+                            <th>0</th>
+                            <th>0</th>
+                            <th>0</th>
+                            <th>0</th>
+                            <th>0</th>
+                            <th>0 Days</th>
+                        </tr>
+                    </tfoot>
+
+                </table>
+
+            </div>
+
+        </div>
+
+
+        <!-- Notes Section -->
+        <div class="complaint-notes mt-4">
+
+            <h5>Important Notes</h5>
+
+            <p><strong>* Resolved:</strong> Includes previous month complaints resolved during current month.</p>
+
+            <p><strong># Pending:</strong> Includes complaints pending at the end of the month.</p>
+
+            <p><strong>^ Avg Time:</strong> Total resolution days divided by total resolved complaints.</p>
+
+            <p>
+                Resolution time is calculated using total number of days taken
+                to resolve each complaint in the current month.
+            </p>
+
+        </div>
+
+    </div>
+</section>
+<!-- COMPLAINT SECTION END -->
+
+
+
+<style>
+
+/* SECTION */
+.complaint-modern{
+position:relative;
+background:#fff;
+overflow:hidden;
+}
+
+/* DOT BG */
+.dot-grid{
+position:absolute;
+inset:0;
+z-index:1;
+opacity:.75;
+background-image:radial-gradient(#dddddd 1px, transparent 1px);
+background-size:24px 24px;
+animation:moveDots 18s linear infinite;
+}
+
+@keyframes moveDots{
+0%{transform:translate(0,0);}
+50%{transform:translate(-20px,-20px);}
+100%{transform:translate(0,0);}
+}
+
+.complaint-modern .container{
+position:relative;
+z-index:5;
+}
+
+/* Heading */
+.complaint-badge{
+display:inline-block;
+padding:10px 18px;
+border-radius:50px;
+background:#111;
+color:#fff;
+font-size:14px;
+font-weight:700;
+}
+
+.complaint-title{
+font-size:56px;
+font-weight:800;
+letter-spacing:-2px;
+color:#111;
+}
+
+.complaint-subtitle{
+font-size:17px;
+color:#666;
+line-height:1.8;
+}
+
+/* Table */
+.complaint-box{
+background:#fff;
+border:1px solid #ececec;
+border-radius:24px;
+padding:20px;
+box-shadow:0 20px 55px rgba(0,0,0,.06);
+}
+
+.complaint-table{
+margin:0;
+}
+
+.complaint-table thead th{
+background:#111;
+color:#fff;
+padding:16px 14px;
+font-size:14px;
+font-weight:700;
+border:none;
+white-space:nowrap;
+}
+
+.complaint-table tbody td{
+padding:15px 14px;
+font-size:14px;
+color:#333;
+border-bottom:1px solid #f1f1f1;
+}
+
+.complaint-table tbody tr:hover td{
+background:#fafafa;
+}
+
+/* LIGHT GRAND TOTAL */
+.complaint-table tfoot th{
+background:#f3f3f3;
+color:#111;
+padding:16px 14px;
+font-size:15px;
+font-weight:800;
+border:none;
+}
+
+/* Notes */
+.complaint-notes{
+background:#fff;
+border:1px solid #ececec;
+border-radius:22px;
+padding:26px;
+box-shadow:0 15px 45px rgba(0,0,0,.05);
+}
+
+.complaint-notes h5{
+font-size:22px;
+font-weight:800;
+color:#111;
+margin-bottom:16px;
+}
+
+.complaint-notes p{
+font-size:15px;
+color:#555;
+line-height:1.8;
+margin-bottom:10px;
+}
+
+/* Mobile */
+@media(max-width:991px){
+
+.complaint-title{
+font-size:40px;
+}
+
+}
+
+@media(max-width:576px){
+
+.complaint-title{
+font-size:30px;
+letter-spacing:-1px;
+}
+
+.complaint-subtitle{
+font-size:15px;
+}
+
+.complaint-table thead th,
+.complaint-table tbody td,
+.complaint-table tfoot th{
+font-size:13px;
+padding:12px;
+}
+
+}
+
+</style>
+
+
+
+
+<!-- TRUST & STATS SECTION - SOCIAL PROOF -->
+<section class="trust-stats-section py-5">
+    <div class="container">
+
+        <div class="trust-stats-grid">
+
+            <!-- Left Side - Heading -->
+            <div class="trust-heading"
+                data-aos="fade-right" data-aos-duration="900">
+
+                <span class="trust-badge"
+                    data-aos="fade-up" data-aos-delay="100">
+                    Why Investors Trust Us
+                </span>
+
+                <h2 class="trust-title"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <span class="gradient-text">Winvest</span> Active Traders<br>
+                    Can't Be Wrong
+                </h2>
+
+                <p class="trust-desc"
+                    data-aos="fade-up" data-aos-delay="300">
+                    SEBI Registered Research Analyst delivering consistent, 
+                    data-driven stock market insights.
+                </p>
+
+                <div class="trust-features">
+
+                    <div class="trust-feature" data-aos="fade-up" data-aos-delay="400">
+                        <i class="fas fa-check-circle"></i>
+                        <span>100% Transparent Track Record</span>
+                    </div>
+
+                    <div class="trust-feature" data-aos="fade-up" data-aos-delay="500">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Real-Time Entry/Exit Alerts</span>
+                    </div>
+
+                    <div class="trust-feature" data-aos="fade-up" data-aos-delay="600">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Dedicated Support 9AM-5PM</span>
+                    </div>
+
+                </div>
+
+                <a href="#complaint"
+                    class="trust-btn"
+                    data-aos="fade-up"
+                    data-aos-delay="700">
+                    View Performance <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <!-- Right Side - Stats Cards -->
+            <div class="stats-grid">
+
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-number">Live</div>
+                    <div class="stat-label">Market Updates</div>
+                    <div class="stat-trend">Daily Coverage</div>
+                </div>
+
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-number">Expert</div>
+                    <div class="stat-label">Research Calls</div>
+                    <div class="stat-trend">Data Driven</div>
+                </div>
+
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="stat-number">High</div>
+                    <div class="stat-label">Accuracy Rate</div>
+                    <div class="stat-trend">Last Months</div>
+                </div>
+
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="stat-number">Fast</div>
+                    <div class="stat-label">Customer Support</div>
+                    <div class="stat-trend">Quick Response</div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<style>
+.trust-stats-section {
+    background: linear-gradient(135deg, #0a0a0a 0%, #0f0f0f 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.trust-stats-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle at 20% 50%, rgba(34,197,94,0.08) 0%, transparent 50%);
+}
+
+.trust-stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.trust-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 50px;
+    color: #22c55e;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.trust-title {
+    font-size: 44px;
+    font-weight: 800;
+    color: #fff;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.trust-title .gradient-text {
+    background: linear-gradient(90deg, #22c55e, #38bdf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.trust-desc {
+    color: #aaa;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.trust-features {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.trust-feature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ddd;
+    font-size: 15px;
+}
+
+.trust-feature i {
+    color: #22c55e;
+    font-size: 18px;
+}
+
+.trust-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 28px;
+    background: #fff;
+    color: #000;
+    border-radius: 40px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.trust-btn:hover {
+    gap: 15px;
+    background: #22c55e;
+    color: #fff;
+}
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 24px;
+    padding: 28px 20px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.08);
+    border-color: rgba(34,197,94,0.3);
+}
+
+.stat-number {
+    font-size: 36px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #22c55e, #38bdf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    color: #ccc;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.stat-trend {
+    color: #22c55e;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+@media (max-width: 992px) {
+    .trust-stats-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .trust-title {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 576px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    .trust-title {
+        font-size: 28px;
+    }
+}
+</style>
+    
+
+
+
+
+<!-- ===============================
+     TRUST / SOCIAL PROOF SECTION
+=================================-->
+
+<section class="wc-trust-section py-5">
+    <div class="container py-lg-5">
+
+        <!-- Heading -->
+        <div class="text-center wc-trust-head mb-5"
+            data-aos="fade-up" data-aos-duration="900">
+
+            <span class="wc-trust-badge" data-aos="fade-up" data-aos-delay="100">
+                ⭐ Trusted Community
+            </span>
+
+            <h2 class="wc-trust-title mt-4" data-aos="fade-up" data-aos-delay="200">
+                Indians Trade With <br> <span class="gradient-brand">Winvest Capitals</span>
+            </h2>
+
+            <p class="wc-trust-subtitle mt-3" data-aos="fade-up" data-aos-delay="300">
+                Investors and traders across India trust our research,
+                alerts and wealth-building strategies every day.
+            </p>
+
+        </div>
+
+        <!-- Review Grid -->
+        <div class="row g-4">
+
+            <!-- Box 1 -->
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="wc-review-card">
+
+                    <div class="wc-review-top">
+                        <div class="wc-user-left">
+                            <div class="wc-user-avatar ar">AR</div>
+                            <div>
+                                <h5>Suresh Salve</h5>
+                                <small>Jalna, India</small>
+                            </div>
+                        </div>
+
+                        <div class="wc-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <p>
+                        "Equity calls are accurate and support team is very helpful.
+                        Great experience so far."
+                    </p>
+
+                    <div class="review-footer">
+                        <i class="fas fa-check-circle"></i> Verified Purchase
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Box 2 -->
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="wc-review-card active-review">
+
+                    <div class="wc-review-top">
+                        <div class="wc-user-left">
+                            <div class="wc-user-avatar sf">SS</div>
+                            <div>
+                                <h5>Sahil Shaikh</h5>
+                                <small>Jalgaon, India</small>
+                            </div>
+                        </div>
+
+                        <div class="wc-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <p>
+                        "Daily option alerts helped me improve discipline and
+                        confidence in trading."
+                    </p>
+
+                    <div class="review-footer">
+                        <i class="fas fa-trophy"></i> Top Rated
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Box 3 -->
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="wc-review-card">
+
+                    <div class="wc-review-top">
+                        <div class="wc-user-left">
+                            <div class="wc-user-avatar fn">AS</div>
+                            <div>
+                                <h5>Azhar Shaikh</h5>
+                                <small>Nashik, India</small>
+                            </div>
+                        </div>
+
+                        <div class="wc-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <p>
+                        "Joined recently and already satisfied with market research
+                        quality and support."
+                    </p>
+
+                    <div class="review-footer">
+                        <i class="fas fa-rocket"></i> New Member
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="trust-badges-row mt-5 pt-4"
+            data-aos="fade-up" data-aos-delay="400">
+
+            <div class="trust-badge-item">
+                <i class="fas fa-shield-alt"></i>
+                <span>SEBI Registered</span>
+            </div>
+
+            <div class="trust-badge-item">
+                <i class="fas fa-user-check"></i>
+                <span>Active Users</span>
+            </div>
+
+            <div class="trust-badge-item">
+                <i class="fas fa-clock"></i>
+                <span>4.8 Avg Rating</span>
+            </div>
+
+            <div class="trust-badge-item">
+                <i class="fas fa-rupee-sign"></i>
+                <span>Capital Managed</span>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<style>
+
+/* ===============================
+   TRUST SECTION - COLORFUL VERSION
+================================= */
+
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+.wc-trust-section{
+    background: linear-gradient(135deg, #ffffff 0%, #f8faff 50%, #ffffff 100%);
+    position:relative;
+    overflow:hidden;
+}
+
+.wc-trust-section::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background-image:
+    linear-gradient(rgba(0,255,136,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,136,0.03) 1px, transparent 1px);
+    background-size:42px 42px;
+    pointer-events: none;
+}
+
+.wc-trust-section .container{
+    position:relative;
+    z-index:2;
+}
+
+/* Heading */
+.wc-trust-badge{
+    display:inline-block;
+    padding:10px 24px;
+    border-radius:50px;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: #00ff88;
+    font-size:13px;
+    font-weight:700;
+    border: 1px solid rgba(0,255,136,0.3);
+    box-shadow: 0 4px 15px rgba(0,255,136,0.1);
+}
+
+.wc-trust-title{
+    font-size:54px;
+    line-height:1.1;
+    font-weight:800;
+    color:#111;
+    letter-spacing:-2px;
+}
+
+.gradient-brand{
+    background: linear-gradient(135deg, #00ff88, #00d4ff, #7b2ff7);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.wc-trust-subtitle{
+    max-width:760px;
+    margin:auto;
+    color:#555;
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Card */
+.wc-review-card{
+    background:#fff;
+    border:1px solid #ececec;
+    border-radius:24px;
+    padding:28px;
+    height:100%;
+    transition:.35s;
+    box-shadow:0 12px 28px rgba(0,0,0,.04);
+    position:relative;
+}
+
+.wc-review-card:hover{
+    transform:translateY(-8px);
+    border-color: #00ff88;
+    box-shadow:0 20px 45px rgba(0,255,136,.12);
+}
+
+.active-review{
+    /* border: 2px solid; */
+    /* border-image: linear-gradient(135deg, #00ff88, #00d4ff) 1; */
+    /* background: linear-gradient(135deg, #ffffff, #fafff5); */
+}
+
+/* Avatar Colors */
+.wc-user-avatar.ar{
+    /* background: linear-gradient(135deg, #00ff88, #00aa55); */
+    background: linear-gradient(135deg, #1a1a2e, #2d3561);
+}
+.wc-user-avatar.sf{
+    /* background: linear-gradient(135deg, #7b2ff7, #00d4ff); */
+    background: linear-gradient(135deg, #1a1a2e, #2d3561);
+}
+.wc-user-avatar.rk{
+    /* background: linear-gradient(135deg, #ff3366, #ff6633); */
+    background: linear-gradient(135deg, #1a1a2e, #2d3561);
+}
+.wc-user-avatar.az{
+    background: linear-gradient(135deg, #1a1a2e, #2d3561);
+    /* background: linear-gradient(135deg, #00d4ff, #0088aa); */
+}
+.wc-user-avatar.vk{
+    background: linear-gradient(135deg, #1a1a2e, #2d3561);
+    /* background: linear-gradient(135deg, #ffaa00, #ff6600); */
+}
+.wc-user-avatar.fn{
+    background: linear-gradient(135deg, #1a1a2e, #2d3561);
+}
+
+.wc-user-avatar{
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:800;
+    font-size:18px;
+    flex-shrink:0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.wc-review-top{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+    margin-bottom:18px;
+}
+
+.wc-user-left{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.wc-review-top h5{
+    margin:0;
+    font-size:18px;
+    font-weight:800;
+    color:#111;
+}
+
+.wc-review-top small{
+    color:#777;
+    font-size:12px;
+}
+
+/* Stars - YELLOW! */
+.wc-stars{
+    display: flex;
+    gap: 4px;
+    white-space:nowrap;
+}
+
+.wc-stars i{
+    color: #ffc107;
+    font-size: 18px;
+    text-shadow: 0 0 4px rgba(255,193,7,0.3);
+}
+
+/* Review Text */
+.wc-review-card p{
+    color:#555;
+    line-height:1.7;
+    font-size:15px;
+    margin:0 0 16px 0;
+    font-style: italic;
+}
+
+/* Review Footer */
+.review-footer{
+    font-size: 11px;
+    color: #00aa55;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(0,0,0,0.05);
+    font-weight: 600;
+}
+
+.review-footer i{
+    font-size: 12px;
+}
+
+/* Trust Badges Row */
+.trust-badges-row{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    border-top: 1px solid rgba(0,0,0,0.05);
+    padding-top: 30px;
+}
+
+.trust-badge-item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1a1a2e;
+    background: rgba(0,255,136,0.08);
+    padding: 10px 22px;
+    border-radius: 50px;
+    border: 1px solid rgba(0,255,136,0.2);
+    transition: all 0.3s;
+}
+
+.trust-badge-item:hover{
+    background: rgba(0,255,136,0.15);
+    transform: translateY(-2px);
+}
+
+.trust-badge-item i{
+    color: #00ff88;
+    font-size: 18px;
+}
+
+/* Active Review Card Glow */
+/* .active-review::before{
+    content: '★ FEATURED ★';
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    background: linear-gradient(135deg, #00ff88, #00aa55);
+    color: #1a1a2e;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 4px 12px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+} */
+
+/* Responsive */
+@media(max-width:991px){
+    .wc-trust-title{
+        font-size:42px;
+    }
+    .trust-badges-row{
+        gap: 20px;
+    }
+    .trust-badge-item{
+        padding: 8px 16px;
+        font-size: 12px;
+    }
+}
+
+@media(max-width:576px){
+    .wc-trust-title{
+        font-size:30px;
+        letter-spacing:-1px;
+    }
+    .wc-trust-subtitle{
+        font-size:16px;
+    }
+    .wc-review-card{
+        padding:22px;
+    }
+    .wc-review-top{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+    .wc-stars{
+        margin-left: 72px;
+    }
+    .trust-badges-row{
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+    .trust-badge-item{
+        width: 80%;
+        justify-content: center;
+    }
+    .active-review::before{
+        font-size: 8px;
+        top: -10px;
+        right: 10px;
+    }
+}
+</style>
+
+
+<section class="risk-strip">
+    <div class="risk-track">
+
+        <span>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            Registration granted by SEBI, membership of BASL (for IAs) or enlistment with Stock Exchanges (for RAs), and certification from NISM in no way guarantee performance of the intermediary or provide any assurance of returns to investors.
+        </span>
+
+
+    </div>
+</section>
+
+    
+
+<!-- FAQ SECTION START -->
+<section class="faq-ultra py-5" id="faq">
+
+    <div class="container">
+
+        <!-- Heading -->
+        <div class="text-center mb-5 mb-sm-2"
+            data-aos="fade-up" data-aos-duration="900">
+
+            <span class="faq-badge" data-aos="fade-up" data-aos-delay="100">
+                Need Help?
+            </span>
+
+            <h2 class="faq-title mt-4"
+                data-aos="fade-up" data-aos-delay="200">
+                Frequently Asked Questions
+            </h2>
+
+            <p class="faq-subtitle"
+                data-aos="fade-up" data-aos-delay="300">
+                Find answers related to stock market advisory, services,
+                registration and investment guidance.
+            </p>
+
+        </div>
+
+        <!-- FAQ -->
+        <div class="faq-wrap">
+
+            <div class="accordion faq-style" id="faqAccordion">
+
+                <!-- Item 1 -->
+                <div class="accordion-item"
+                    data-aos="fade-up" data-aos-delay="100">
+
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq1">
+                            What services does Winvest Capitals provide?
+                        </button>
+                    </h2>
+
+                    <div id="faq1" class="accordion-collapse collapse show"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            We provide stock market research, investment advisory,
+                            portfolio guidance and market insights for investors.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="accordion-item"
+                    data-aos="fade-up" data-aos-delay="200">
+
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq2">
+                            Are you SEBI Registered?
+                        </button>
+                    </h2>
+
+                    <div id="faq2" class="accordion-collapse collapse"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Yes, Winvest Capitals is a SEBI Registered Research Analyst.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="accordion-item"
+                    data-aos="fade-up" data-aos-delay="300">
+
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq3">
+                            How can I start your service?
+                        </button>
+                    </h2>
+
+                    <div id="faq3" class="accordion-collapse collapse"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            You can contact us through call, WhatsApp or contact form.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="accordion-item"
+                    data-aos="fade-up" data-aos-delay="400">
+
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq4">
+                            Do you guarantee profit?
+                        </button>
+                    </h2>
+
+                    <div id="faq4" class="accordion-collapse collapse"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            No. Market investments are subject to risk. We provide research only.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- FAQ SECTION END -->
+
+<style>
+
+/* SECTION */
+.faq-ultra{
+background:linear-gradient(135deg,#ffffff,#f8f8f8,#ffffff);
+}
+
+/* HEADING */
+.faq-badge{
+display:inline-block;
+padding:10px 20px;
+border-radius:50px;
+background:#111;
+color:#fff;
+font-size:14px;
+font-weight:700;
+}
+
+.faq-title{
+font-size:58px;
+font-weight:800;
+color:#111;
+letter-spacing:-2px;
+}
+
+.faq-subtitle{
+font-size:17px;
+color:#666;
+max-width:760px;
+margin:auto;
+line-height:1.8;
+}
+
+/* WRAP */
+.faq-wrap{
+max-width:950px;
+margin:auto;
+}
+
+/* ITEM */
+.faq-style .accordion-item{
+border:none;
+margin-bottom:18px;
+background:transparent;
+}
+
+/* BUTTON NEW DESIGN */
+.faq-style .accordion-button{
+background:#ffffff;
+border:1px solid #ececec;
+border-radius:18px !important;
+padding:24px 28px;
+font-size:19px;
+font-weight:700;
+color:#111;
+box-shadow:0 15px 40px rgba(0,0,0,.05);
+transition:.3s;
+}
+
+.faq-style .accordion-button:hover{
+transform:translateY(-3px);
+box-shadow:0 20px 45px rgba(0,0,0,.08);
+}
+
+/* OPENED */
+.faq-style .accordion-button:not(.collapsed){
+background:#111;
+color:#fff;
+border-color:#111;
+box-shadow:0 18px 45px rgba(0,0,0,.18);
+}
+
+/* BODY */
+.faq-style .accordion-body{
+background:#fff;
+margin-top:10px;
+border-radius:18px;
+padding:24px 28px;
+font-size:15px;
+line-height:1.9;
+color:#555;
+border:1px solid #ececec;
+box-shadow:0 15px 35px rgba(0,0,0,.04);
+}
+
+/* REMOVE GREEN ICON */
+.faq-style .accordion-button::after{
+filter:brightness(0);
+}
+
+.faq-style .accordion-button:not(.collapsed)::after{
+filter:brightness(0) invert(1);
+}
+
+.faq-style .accordion-button:focus{
+box-shadow:none;
+}
+
+/* MOBILE */
+@media(max-width:991px){
+
+.faq-title{
+font-size:42px;
+}
+
+}
+
+@media(max-width:576px){
+
+.faq-title{
+font-size:30px;
+letter-spacing:-1px;
+}
+
+.faq-subtitle{
+font-size:15px;
+}
+
+.faq-style .accordion-button{
+font-size:16px;
+padding:18px;
+}
+
+.faq-style .accordion-body{
+padding:18px;
+}
+
+}
+
+</style>
+
+
+<section class="wc-disclaimer-light py-5">
+    <div class="container">
+        <div class="wc-disclaimer-card">
+
+            <div class="wc-disclaimer-header">
+                <span class="wc-badge">Important Notice</span>
+                <h4>Disclaimer</h4>
+            </div>
+
+            <div class="wc-disclaimer-body">
+                <p>
+                    Investments in the securities market are subject to market risks. 
+                    Read all related documents carefully before investing.
+                </p>
+
+                <p>
+                    Registration granted by SEBI, membership of BASL (for IAs) or 
+                    enlistment with Stock Exchanges (for RAs), and certification from 
+                    NISM in no way guarantee performance of the intermediary or 
+                    provide any assurance of returns to investors.
+                </p>
+
+                <p class="mb-0">
+                    Past performance is not a reliable indicator of future results. 
+                    Investments are subject to market risks.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<style>
+    .wc-disclaimer-light {
+    background: #ffffff;
+}
+
+.wc-disclaimer-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 30px 35px;
+    max-width: 1000px;
+    margin: auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    border: 1px solid rgba(0,0,0,0.01);
+    position: relative;
+    overflow: hidden;
+}
+
+/* top gradient highlight */
+.wc-disclaimer-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 100%;
+    background: linear-gradient(90deg, #000000, #494d52);
+}
+
+.wc-disclaimer-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.wc-badge {
+    display: inline-block;
+    background: black;
+    color: #ffffff;
+    font-size: 12px;
+    padding: 5px 12px;
+    border-radius: 50px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.wc-disclaimer-header h4 {
+    font-weight: 600;
+    color: #0b1f3a;
+}
+
+.wc-disclaimer-body p {
+    font-size: 14.5px;
+    color: #5c6b7a;
+    line-height: 1.7;
+    margin-bottom: 12px;
+    text-align: center;
+}
+</style>
+        
+
+        <!-- ========================= -->
+<!-- Premium Footer Start -->
+<!-- ========================= -->
+<!-- ===================================== -->
+<!-- FINAL PREMIUM FOOTER - WINVEST CAPITAL -->
+<!-- ===================================== -->
+
+<footer class="footer-premium pt-4 pb-3">
+
+    <!-- Animated Market Graph -->
+    <div class="stock-live-bg">
+
+        <svg viewBox="0 0 2000 500" preserveAspectRatio="none">
+
+            <!-- Green -->
+            <path class="graph-line green-line"
+            d="M0 430 L90 410 L180 420 L270 360 L360 390 L450 300 L540 330 L630 240 L720 280 L810 170 L900 220 L990 130 L1080 180 L1170 90 L1260 140 L1350 60 L1440 110 L1530 30 L1620 70 L1710 20 L1800 50 L1900 10 L2000 25"/>
+
+            <!-- Red -->
+            <path class="graph-line red-line"
+            d="M0 80 L90 120 L180 90 L270 150 L360 110 L450 210 L540 170 L630 260 L720 210 L810 320 L900 260 L990 360 L1080 300 L1170 410 L1260 340 L1350 460 L1440 380 L1530 490 L1620 420 L1710 500 L1800 450 L1900 500 L2000 470"/>
+
+            <!-- Blue -->
+            <path class="graph-line blue-line"
+            d="M0 300 L90 240 L180 290 L270 220 L360 270 L450 180 L540 250 L630 140 L720 230 L810 110 L900 190 L990 80 L1080 170 L1170 60 L1260 150 L1350 40 L1440 130 L1530 20 L1620 100 L1710 10 L1800 90 L1900 15 L2000 60"/>
+
+        </svg>
+
+    </div>
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- About -->
+            <div class="col-lg-4 col-md-6">
+                <div class="footer-box">
+
+    <!-- Logo + Text Same Line -->
+    <div class="brand-row">
+
+        <img src="image/Winvest_logo.png" class="footer-logo" alt="logo">
+
+        <p class="footer-text mb-0">
+            Trusted stock market research, investment guidance and
+            financial advisory solutions with transparency.
+        </p>
+
+    </div>
+    <div class="footer-badge mt-3">
+        SEBI Registered Research Analyst
+    </div>
+
+
+</div>
+            </div>
+
+            <!-- Links -->
+            <div class="col-lg-2 col-md-6">
+    <div class="footer-box">
+
+        <h4 class="footer-h4">Links</h4>
+
+        <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-user"></i> About Us</a></li>
+            <li><a href="service.html"><i class="fas fa-briefcase"></i> Services</a></li>
+            <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+
+    </div>
+</div>
+
+            <!-- Support -->
+            <div class="col-lg-3 col-md-6">
+    <div class="footer-box">
+
+        <h4 class="footer-h4">Support</h4>
+
+        <ul class="footer-links">
+            <li><a href="privacy_policy.html"><i class="fas fa-user-shield"></i> Privacy Policy</a></li>
+            <li><a href="Terms.html"><i class="fas fa-file-contract"></i> Terms & Condition</a></li>
+            <li><a href="refund_policy.html"><i class="fas fa-undo"></i> Refund Policy</a></li>
+            <li><a href="complaint_data.html"><i class="fas fa-exclamation-circle"></i> Complaint Data</a></li>
+            <li><a href="investercharter.html"><i class="fas fa-chart-line"></i> Invester Charter</a></li>
+            <li><a href="Grievanceredressalpolicy.html"><i class="fas fa-balance-scale"></i> Grievance Redressal Policy</a></li>
+        </ul>
+
+    </div>
+</div>
+
+            <!-- Contact -->
+            <div class="col-lg-3 col-md-6">
+                <div class="footer-box">
+
+                    <h4 class="footer-h4">Contact</h4>
+
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>401-A 4th Floor Gurudatta Plaza, Beside HP Petrol Pump,
+            Ganesh Colony Road, Jalgaon, Maharashtra - 425001</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>winvestcapitals25@gmail.com</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 9579557272</span>
+                    </div>
+
+                    <div class="social-icons mt-3">
+                        <a href="https://t.me/WinvestCapitals"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="https://www.instagram.com/Winvest_Capitals"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:winvestcapitals25@gmail.com"><i class="fa fa-envelope"></i></a>
+                        <!-- <a href="#"><i class="fab fa-linkedin-in"></i></a> -->
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom mt-4">
+
+            <p>© 2026 Winvest Capitals. All Rights Reserved.</p>
+
+            <!-- <p>Built with Trust & Growth</p> -->
+
+        </div>
+
+    </div>
+
+</footer>
+
+<link rel="stylesheet" href="css/footerstyle.css">
+        
+
+<!-- Back to Top -->
+<a href="#" class="btn btn-primary btn-lg-square rounded-circle back-to-top" style="background-color: #000000;color: white;"><i class="fa fa-arrow-up"></i></a>   
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/919579557272?text=Hello%20Winvest%20Capitals%2C%20I%20want%20more%20information"
+   target="_blank"
+   class="btn btn-success btn-lg-square rounded-circle whatsapp-btn">
+   <i class="fab fa-whatsapp"></i>
+</a>
+
+        
+        <!-- JavaScript Libraries -->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="lib/wow/wow.min.js"></script>
+        <script src="lib/easing/easing.min.js"></script>
+        <script src="lib/waypoints/waypoints.min.js"></script>
+        <script src="lib/counterup/counterup.min.js"></script>
+        <script src="lib/lightbox/js/lightbox.min.js"></script>
+        <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+        
+
+        <!-- Template Javascript -->
+        <script src="js/main.js"></script>
+
+                <script src="js/main.js"></script>
+                <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    
+    <script>
+    AOS.init({
+      duration: 900,
+      once: true,
+      offset: 100
+    });
+    </script>
+
+    </body>
+
+</html>

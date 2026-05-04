@@ -1,0 +1,408 @@
+<section class="hero-winvest" id="hero-bg">
+
+    <!-- Candlestick Chart Background -->
+    <canvas id="candleCanvas" class="candle-canvas"></canvas>
+
+    <div class="container">
+        <div class="hero-center">
+
+            <span class="hero-badge">
+                ⚡ SEBI Registered Research Analyst
+            </span>
+
+            <h1 class="hero-title">
+                Trusted Research For
+            </h1>
+
+            <div class="hero-dynamic-wrap">
+                <span class="typing-word"></span>
+            </div>
+
+            <p class="hero-text">
+                Premium stock market research, portfolio guidance,
+                and strategic wealth planning for serious investors.
+            </p>
+
+            <div class="reg-text">
+                Registration No : <strong>INH000025124</strong>
+            </div>
+
+            <div class="hero-btns">
+                <a href="#" class="btn-main">Explore Plans →</a>
+                <a href="#" class="btn-outline-main">Contact Us</a>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+body{
+margin:0;
+padding:0;
+font-family:'Inter',sans-serif;
+background:#ffffff;
+overflow-x:hidden;
+}
+
+.hero-winvest{
+position:relative;
+overflow:hidden;
+padding:20px 0 90px;
+min-height:calc(100vh - 120px);
+background:linear-gradient(135deg,#ffffff 0%,#f0f4ff 25%,#e8eeff 50%,#f5f0ff 75%,#ffffff 100%);
+}
+
+/* Candlestick Canvas */
+.candle-canvas{
+position:absolute !important;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:1;
+opacity:0.4;
+}
+
+/* Vanta Globe Canvas */
+canvas:not(.candle-canvas){
+position:absolute !important;
+top:0;
+left:0;
+z-index:2;
+opacity:0.35;
+}
+
+.hero-center{
+position:relative;
+z-index:10;
+text-align:left;
+max-width:1100px;
+margin:auto;
+padding:0 20px;
+display:flex;
+flex-direction:column;
+align-items:flex-start;
+justify-content:center;
+min-height:78vh;
+}
+
+.hero-badge{
+display:inline-block;
+padding:12px 22px;
+border-radius:50px;
+font-size:14px;
+font-weight:700;
+background:linear-gradient(135deg,#1a1a2e,#16213e);
+color:#00ff88;
+margin-bottom:28px;
+border:1px solid rgba(0,255,136,0.3);
+box-shadow:0 4px 15px rgba(0,255,136,0.1);
+letter-spacing:0.5px;
+z-index:11;
+}
+
+.hero-title{
+font-size:72px;
+font-weight:800;
+line-height:1.05;
+margin:0;
+background:linear-gradient(135deg,#1a1a2e,#2d3561);
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+max-width:700px;
+z-index:11;
+}
+
+.hero-dynamic-wrap{
+height:90px;
+display:flex;
+justify-content:flex-start;
+align-items:center;
+z-index:11;
+}
+
+.typing-word{
+font-size:72px;
+font-weight:800;
+background:linear-gradient(135deg,#00ff88,#00d4ff,#7b2ff7);
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+white-space:nowrap;
+overflow:hidden;
+border-right:4px solid #00ff88;
+width:0;
+animation:typingCycle 12s infinite, blink .8s infinite;
+text-shadow:0 0 30px rgba(0,255,136,0.3);
+}
+
+.typing-word::before{
+content:"Growth";
+animation:wordChange 12s infinite;
+}
+
+@keyframes wordChange{
+0%,24%{content:"Growth";}
+25%,44%{content:"Returns";}
+45%,64%{content:"Success";}
+65%,84%{content:"Wealth";}
+85%,100%{content:"Profit 📈";}
+}
+
+@keyframes typingCycle{
+0%,100%{width:0;}
+10%,18%{width:8ch;}
+22%{width:0;}
+30%,38%{width:8ch;}
+42%{width:0;}
+50%,58%{width:8ch;}
+62%{width:0;}
+70%,78%{width:7ch;}
+82%{width:0;}
+90%,98%{width:9ch;}
+}
+
+@keyframes blink{
+50%{border-color:transparent;}
+}
+
+.hero-text{
+font-size:22px;
+line-height:1.8;
+background:linear-gradient(135deg,#444,#666);
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+max-width:760px;
+margin:30px 0 0;
+font-weight:500;
+z-index:11;
+}
+
+.reg-text{
+margin-top:22px;
+font-size:22px;
+font-weight:500;
+color:#1a1a2e;
+z-index:11;
+}
+
+.reg-text strong{
+font-weight:800;
+background:linear-gradient(135deg,#00ff88,#00d4ff);
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+}
+
+.hero-btns{
+display:flex;
+justify-content:flex-start;
+gap:16px;
+flex-wrap:wrap;
+margin-top:36px;
+z-index:11;
+}
+
+.btn-main{
+background:linear-gradient(135deg,#1a1a2e,#16213e);
+color:#00ff88;
+padding:16px 38px;
+border-radius:14px;
+text-decoration:none;
+font-weight:700;
+transition:all 0.3s ease;
+border:1px solid rgba(0,255,136,0.3);
+box-shadow:0 4px 15px rgba(0,255,136,0.1);
+display:inline-block;
+}
+
+.btn-main:hover{
+transform:translateY(-2px);
+box-shadow:0 8px 25px rgba(0,255,136,0.2);
+background:linear-gradient(135deg,#16213e,#1a1a2e);
+color:#00ffaa;
+}
+
+.btn-outline-main{
+border:2px solid transparent;
+background:linear-gradient(135deg,#1a1a2e,#16213e) padding-box, linear-gradient(135deg,#00ff88,#00d4ff,#7b2ff7) border-box;
+color:#00ff88;
+padding:16px 38px;
+border-radius:14px;
+text-decoration:none;
+font-weight:700;
+transition:all 0.3s ease;
+display:inline-block;
+}
+
+.btn-outline-main:hover{
+transform:translateY(-2px);
+box-shadow:0 8px 25px rgba(0,212,255,0.2);
+color:#00ffaa;
+}
+
+@media(max-width:768px){
+
+.hero-winvest{
+padding:100px 0 80px;
+}
+
+.hero-center{
+text-align:center;
+align-items:center;
+min-height:auto;
+}
+
+.hero-title,
+.typing-word{
+font-size:42px;
+}
+
+.hero-dynamic-wrap{
+height:55px;
+justify-content:center;
+}
+
+.hero-text,
+.reg-text{
+font-size:16px;
+margin-top:20px;
+}
+
+.hero-btns{
+justify-content:center;
+}
+
+.candle-canvas{
+opacity:0.25;
+}
+}
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+
+<script>
+// Candlestick Chart Animation
+const canvas = document.getElementById('candleCanvas');
+const ctx = canvas.getContext('2d');
+
+function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+}
+
+let candles = [];
+const CANDLE_COUNT = 45;
+let time = 0;
+
+class Candle {
+    constructor(x, y, width, height, isGreen) {
+        this.x = x;
+        this.y = y;
+        this.width = width;
+        this.height = height;
+        this.isGreen = isGreen;
+        this.wickHeight = height * 1.4;
+        this.speed = 0.2 + Math.random() * 0.4;
+        this.phase = Math.random() * Math.PI * 2;
+        this.originalY = y;
+        this.originalHeight = height;
+    }
+    
+    update(currentTime) {
+        this.y = this.originalY + Math.sin(currentTime * this.speed + this.phase) * 12;
+        this.height = this.originalHeight + Math.sin(currentTime * this.speed * 1.3 + this.phase) * 6;
+    }
+    
+    draw(ctx, currentTime) {
+        this.update(currentTime);
+        
+        // Draw wick
+        ctx.beginPath();
+        ctx.moveTo(this.x + this.width/2, this.y - this.wickHeight/2);
+        ctx.lineTo(this.x + this.width/2, this.y + this.wickHeight/2);
+        ctx.strokeStyle = this.isGreen ? 'rgba(0, 255, 136, 0.5)' : 'rgba(255, 51, 102, 0.5)';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+        
+        // Draw body with gradient
+        const gradient = ctx.createLinearGradient(this.x, this.y - this.height/2, this.x, this.y + this.height/2);
+        if (this.isGreen) {
+            gradient.addColorStop(0, 'rgba(0, 255, 136, 0.4)');
+            gradient.addColorStop(1, 'rgba(0, 170, 85, 0.2)');
+        } else {
+            gradient.addColorStop(0, 'rgba(255, 51, 102, 0.4)');
+            gradient.addColorStop(1, 'rgba(200, 0, 50, 0.2)');
+        }
+        
+        ctx.fillStyle = gradient;
+        ctx.fillRect(this.x, this.y - this.height/2, this.width, this.height);
+        
+        // Border
+        ctx.strokeStyle = this.isGreen ? 'rgba(0, 255, 136, 0.6)' : 'rgba(255, 51, 102, 0.6)';
+        ctx.lineWidth = 1;
+        ctx.strokeRect(this.x, this.y - this.height/2, this.width, this.height);
+    }
+}
+
+function initCandles() {
+    candles = [];
+    const candleWidth = 28;
+    const spacing = 12;
+    const totalWidth = CANDLE_COUNT * (candleWidth + spacing);
+    const startX = (canvas.width - totalWidth) / 2;
+    
+    for (let i = 0; i < CANDLE_COUNT; i++) {
+        const isGreen = Math.random() > 0.45;
+        const height = 35 + Math.random() * 90;
+        const x = startX + i * (candleWidth + spacing);
+        const y = canvas.height/2 + (Math.random() - 0.5) * 120;
+        
+        const candle = new Candle(x, y, candleWidth, height, isGreen);
+        candles.push(candle);
+    }
+}
+
+function animateCandles() {
+    if (!ctx) return;
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    
+    time += 0.025;
+    
+    candles.forEach(candle => {
+        candle.draw(ctx, time);
+    });
+    
+    requestAnimationFrame(animateCandles);
+}
+
+window.addEventListener('resize', () => {
+    resizeCanvas();
+    initCandles();
+});
+
+resizeCanvas();
+initCandles();
+animateCandles();
+
+// Vanta Globe with colorful settings
+VANTA.GLOBE({
+    el: "#hero-bg",
+    mouseControls: true,
+    touchControls: true,
+    gyroControls: false,
+    backgroundColor: 0xffffff,
+    color: 0x00ff88,
+    color2: 0x7b2ff7,
+    size: 1.10,
+    spacing: 22.00,
+    showDots: true
+});
+</script>

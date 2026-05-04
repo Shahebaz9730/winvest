@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Winvestcapitals</title>
+            <link rel="icon" type="image/png" href="image/Winvest_logo.png">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="" name="keywords" />
+    <meta content="" name="description" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Roboto:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icon Font Stylesheet -->
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div id="navbar"></div>
+
+    <script>
+      fetch("navbar2.html")
+        .then((res) => res.text())
+        .then((data) => {
+          document.getElementById("navbar").innerHTML = data;
+          setActiveNav(); // 👈 important
+        });
+    </script>
+    <script src="poc.js"></script>
+      
+<script>
+function setActiveNav() {
+    let currentPage = window.location.pathname.split("/").pop();
+
+    if (currentPage === "") {
+        currentPage = "index.html";
+    }
+
+    let links = document.querySelectorAll(".nav-link");
+
+    links.forEach(link => {
+        let linkPage = link.getAttribute("href");
+
+        if (linkPage === currentPage) {
+            link.classList.add("active");
+        }
+    });
+}
+</script>
+
+
+<section class="wc-breadcrumb" style="background:url('image/bread3.png') center 40%/cover no-repeat !important; margin-top: 70px;">
+
+    <div class="wc-overlay"></div>
+
+    <div class="container">
+
+        <div class="wc-bread-wrap">
+
+            <span class="wc-mini-badge">
+                Winvest Capitals
+            </span>
+
+            <h1 class="wc-page-title">
+                Packages
+            </h1>
+
+            <div class="wc-path">
+
+                <a href="index.html">Home</a>
+
+                <span><i class="fas fa-angle-right"></i></span>
+
+                <strong>Packages</strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<!-- CORE VALUES SECTION -->
+<section class="values-section py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="values-badge">Our Core Values</span>
+            <h2 class="values-title">What Drives <span class="gradient-text">Winvest Capitals</span></h2>
+            <p class="values-subtitle">The principles that guide our research and relationships</p>
+        </div>
+
+        <div class="values-grid">
+            
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h4>Data-Driven Research</h4>
+                <p>Every recommendation is backed by thorough technical & fundamental analysis, not gut feelings.</p>
+            </div>
+
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h4>100% Transparency</h4>
+                <p>No hidden charges, no conflict of interest. We disclose everything openly.</p>
+            </div>
+
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h4>Discipline & Patience</h4>
+                <p>We follow strict risk management and never recommend impulsive trades.</p>
+            </div>
+
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h4>Client First Approach</h4>
+                <p>Your profit is our priority. We measure success by your returns.</p>
+            </div>
+
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h4>Continuous Learning</h4>
+                <p>Markets evolve, and so do we. We constantly upgrade our strategies.</p>
+            </div>
+
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h4>Ethical Practices</h4>
+                <p>SEBI registered and compliant. We operate with highest integrity.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<style>
+.values-section {
+    background: #f8fafc;
+}
+
+.values-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    background: #111;
+    color: #fff;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.values-title {
+    font-size: 38px;
+    font-weight: 800;
+    color: #111;
+    margin-bottom: 12px;
+}
+
+.values-subtitle {
+    color: #666;
+    font-size: 16px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.value-card {
+    background: #fff;
+    border: 1px solid #eef2f6;
+    border-radius: 24px;
+    padding: 30px 25px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.value-card:hover {
+    transform: translateY(-8px);
+    border-color: #22c55e;
+    box-shadow: 0 20px 35px rgba(0,0,0,0.05);
+}
+
+.value-icon {
+    width: 64px;
+    height: 64px;
+    background: #0a0a0a;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 26px;
+    color: #fff;
+    transition: all 0.3s;
+}
+
+.value-card:hover .value-icon {
+    background: linear-gradient(135deg, #22c55e, #38bdf8);
+    transform: scale(1.05);
+}
+
+.value-card h4 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #111;
+    margin-bottom: 12px;
+}
+
+.value-card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+}
+
+@media (max-width: 992px) {
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .values-title {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 640px) {
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+    .values-title {
+        font-size: 28px;
+    }
+}
+</style>
+
+
+    <!-- Footer yaha load hoga -->
+    <div id="footer"></div>
+
+    <script>
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer").innerHTML = data;
+        });
+    </script>
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary btn-lg-square rounded-circle back-to-top"
+      ><i class="fa fa-arrow-up"></i
+    ></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

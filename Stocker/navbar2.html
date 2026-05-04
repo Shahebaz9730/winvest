@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sticky Navbar</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+/* background:#f5f5f5; */
+/* height:2000px; */
+}
+
+/* ================= NAVBAR ================= */
+
+.custom-navbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+z-index:99999;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:4px 35px;
+background: rgb(0, 0, 0);
+/* background:rgba(255,255,255,0.90); */
+backdrop-filter:blur(12px);
+-webkit-backdrop-filter:blur(12px);
+
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+border-bottom:1px solid rgba(0,0,0,0.06);
+}
+
+/* LEFT LOGO */
+.nav-left{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.nav-logo{
+width:67px;
+height:67px;
+border-radius:10px;
+object-fit:cover;
+}
+
+.brand-text h2{
+font-size:24px;
+font-weight:800;
+color:#ffffff;
+line-height:1;
+}
+
+.brand-text span{
+font-size:13px;
+color:#666;
+}
+
+/* MENU */
+.nav-menu{
+display:flex;
+align-items:center;
+gap:34px;
+}
+
+.nav-menu a{
+text-decoration:none;
+color:#ffffff;
+font-size:16px;
+font-weight:600;
+position:relative;
+transition:0.3s;
+}
+
+.nav-menu a::after{
+content:'';
+position:absolute;
+left:0;
+bottom:-6px;
+width:0%;
+height:2px;
+background:#ffffff;
+transition:0.3s;
+}
+
+.nav-menu a:hover{
+/* color:#00c97b; */
+}
+
+.nav-menu a:hover::after{
+width:100%;
+}
+
+/* BUTTON */
+.nav-btn{
+padding:10px 22px;
+background:#ffffff;
+color:#000000;
+text-decoration:none;
+border-radius:40px;
+font-weight:700;
+transition:0.3s;
+}
+
+.nav-btn:hover{
+/* background:#00c97b; */
+background: #d7d7d7;
+  color: #000000;
+  transition: 0.3s;
+/* border: 1px solid black; */
+}
+
+/* MOBILE ICON */
+.menu-toggle{
+display:none;
+font-size:28px;
+cursor:pointer;
+color:#ffffff;
+}
+
+/* MOBILE */
+@media(max-width:991px){
+
+.custom-navbar{
+padding:14px 20px;
+}
+
+/* MENU TOGGLE ICON */
+.menu-toggle{
+display:block;
+z-index:101;
+}
+
+/* MOBILE SIDEBAR MENU */
+
+.nav-menu{
+position:fixed;
+top:0;
+right:-100%;
+width:50%;
+height:100vh;
+background:#000000;
+
+flex-direction:column;
+align-items:flex-start;
+justify-content:flex-start;
+
+padding:90px 25px 25px;
+gap:22px;
+
+display:flex;
+transition:0.4s ease;
+
+box-shadow:-10px 0 30px rgba(0,0,0,0.10);
+z-index:100;
+}
+
+.nav-menu.active::before{
+content:'';
+position:fixed;
+top:0;
+left:0;
+width:50%;
+height:100vh;
+background:rgba(0,0,0,0.45);
+backdrop-filter:blur(6px);
+-webkit-backdrop-filter:blur(6px);
+z-index:-1;
+}
+
+/* OPEN MENU */
+.nav-menu.active{
+right:0;
+}
+
+/* LINKS */
+.nav-menu a{
+font-size:18px;
+width:100%;
+padding:10px 0;
+border-bottom:1px solid #eee;
+}
+
+/* hide desktop buttons */
+.nav-btn{
+display:none;
+}
+
+.brand-text h2{
+font-size:20px;
+}
+
+}
+
+
+
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="custom-navbar">
+
+<div class="nav-left">
+<img src="image/Winvest_logo.png" alt="stock market website" class="nav-logo">
+
+<div class="brand-text" style="line-height: 13px;">
+<h2 style="margin-bottom: 0;">Winvest Capitals</h2>
+<!-- <span>Research Analyst</span> -->
+</div>
+</div>
+
+<div class="nav-menu" id="menu">
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="about.html" class="nav-link">About</a>
+  <a href="service.html" class="nav-link">Services</a>
+  <!-- <a href="package.html" class="nav-link">Packages</a> -->
+  <a href="contact.html" class="nav-link">Contact</a>
+</div>
+<div class="d-flex ">
+<div class="poc">
+      <style>
+        .nav-link.active {
+  /* color: red !important; */
+  font-weight: bold;
+  border-bottom: 3px solid rgb(255, 255, 255);
+}
+        #mainContent {
+          margin-right: 0;
+          transition: margin-right 0.3s ease-in-out;
+        }
+
+        .topHeader {
+          background-color: #0d2b52;
+          color: white;
+        }
+
+        :root {
+          --primary-color: #00c97b;
+          --primary-dark: #0d2b52;
+          --secondary-color: #1a3d6e;
+          --light-bg: #f8fafc;
+          --white: #ffffff;
+          --dark: #111111;
+          --shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        body {
+          overflow-x: hidden;
+        }
+
+        .top-header {
+          background: linear-gradient(90deg, var(--primary-dark), var(--secondary-color));
+          color: var(--white);
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 8px 15px;
+          font-size: 13px;
+          box-shadow: var(--shadow);
+          position: relative;
+          z-index: 1000;
+        }
+
+        .top-header span {
+          color: #fff;
+        }
+
+        .top-header .number span {
+          margin-right: 10px;
+        }
+
+        .accessibility-btn {
+          padding: 12px 24px;
+          background: var(--primary-dark);
+          color: var(--white);
+          border-radius: 40px;
+          font-weight: 700;
+          transition: 0.3s;
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          border: none;
+          cursor: pointer;
+          font-size: 14px;
+          text-decoration: none;
+        }
+
+        .accessibility-btn:hover {
+          background: var(--primary-color);
+        }
+
+        .skip a {
+          color: var(--white);
+          text-decoration: none;
+          font-weight: 500;
+          padding: 4px 8px;
+          border-radius: 4px;
+          transition: background 0.3s;
+        }
+
+        .skip a:hover {
+          background: rgba(255, 255, 255, 0.2);
+        }
+
+        #google_translate_element .goog-te-gadget-simple {
+          font-size: 13px !important;
+          padding: 5px 7px !important;
+          border-radius: 4px;
+          background: var(--white) !important;
+          color: #333 !important;
+          border: 1px solid #ddd !important;
+        }
+
+        .goog-te-gadget-simple a,
+        .goog-te-gadget-simple span {
+          font-size: 13px !important;
+          text-decoration: none !important;
+          color: #333 !important;
+        }
+
+        #accessibilityPanel {
+          position: fixed;
+          top: 0px;
+          right: -450px;
+          width: 430px;
+          height: calc(100vh);
+          background: var(--light-bg);
+          border-radius: 0px;
+          box-shadow: var(--shadow);
+          transition: right 0.3s ease-in-out;
+          z-index: 9999;
+          overflow-y: auto;
+          max-width: 90%;
+        }
+
+        #accessibilityPanel.active {
+          right: 0;
+        }
+
+        #accessibilityPanel.active ~ #mainContent,
+        #accessibilityPanel.active ~ #main-content {
+          margin-right: 450px;
+        }
+
+        @media (max-width: 768px) {
+          #accessibilityPanel {
+            width: 100%;
+            border-radius: 0;
+            height: 100%;
+            max-width: 100%;
+          }
+
+          #accessibilityPanel.active {
+            right: 0;
+            height: 100vh;
+          }
+
+          #accessibilityPanel.active ~ #mainContent,
+          #accessibilityPanel.active ~ #main-content {
+            margin-right: 0;
+          }
+        }
+
+        .accessibility-header {
+          background: linear-gradient(90deg, var(--primary-dark), var(--secondary-color));
+          color: var(--white);
+          padding: 0.8rem;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          position: sticky;
+          top: 0;
+          z-index: 10;
+        }
+
+        .accessibility-header h5 {
+          margin: 0;
+          font-size: 1.3rem;
+          font-weight: 700;
+          color: #fff;
+        }
+
+        #closePanel {
+          cursor: pointer;
+          font-size: 1.2rem;
+          background: transparent;
+          color: var(--white);
+          border-radius: 50%;
+          width: 25px;
+          height: 25px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          transition: background 0.3s;
+          font-weight: 900;
+        }
+
+        #closePanel:hover {
+          background: rgba(255, 255, 255, 0.2);
+        }
+
+        .option-btn,
+        .option-btn1 {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          height: 100px;
+          border-radius: 6px;
+          border: none;
+          background: var(--white) !important;
+          box-shadow: var(--shadow) !important;
+          transition: all 0.2s ease;
+          font-size: 13px;
+          font-weight: 500;
+          color: var(--dark);
+          cursor: pointer;
+        }
+
+        .option-btn i,
+        .option-btn1 i {
+          font-size: 18px;
+          margin-bottom: 4px;
+          color: var(--primary-dark);
+        }
+
+        .option-btn:hover,
+        .option-btn1:hover {
+          transform: translateY(-2px);
+          box-shadow: 0 5px 12px rgba(0, 201, 123, 0.2);
+          border: 1px solid var(--primary-color);
+        }
+
+        .option-btn.active,
+        .option-btn1.active {
+          border: 2px solid var(--primary-color) !important;
+          box-shadow: 0 0 10px rgba(0, 201, 123, 0.4) !important;
+        }
+
+        .d-grid {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 10px;
+          padding: 12px;
+        }
+
+        .high-contrast {
+          background: #000 !important;
+          color: #fff !important;
+        }
+
+        .high-contrast * {
+          background: #000 !important;
+          color: #fff !important;
+        }
+
+        .highlighted-link {
+          background: #ffeb3b !important;
+          color: #000 !important;
+          padding: 2px 4px;
+          border-radius: 3px;
+        }
+
+        #main-content {
+          margin-right: 0;
+          transition: margin-right 0.3s ease-in-out;
+          padding: 20px;
+        }
+
+        #accessibilityPanel.active ~ #main-content {
+          margin-right: 450px;
+        }
+
+        @media (max-width: 768px) {
+          #accessibilityPanel.active ~ #main-content {
+            margin-right: 0;
+          }
+
+          .top-header {
+            justify-content: center;
+          }
+        }
+
+        .animations-paused,
+        .animations-paused * {
+          animation-play-state: paused !important;
+          transition: none !important;
+        }
+
+        .d-grid {
+          border: 2px solid #e2e8f0;
+          margin: 0 10px;
+          border-radius: 10px;
+        }
+
+        
+</style>
+<!-- =========================================
+1) MOBILE ME ACCESSIBILITY TEXT HIDE KARNA
+YE CSS LAST ME ADD KAR
+========================================= -->
+
+<style>
+
+@media(max-width:991px){
+
+#togglePanel span{
+display:none;
+}
+
+#togglePanel{
+width:46px;
+height:46px;
+padding:0 !important;
+border-radius:50% !important;
+display:flex !important;
+align-items:center;
+justify-content:center;
+}
+
+#togglePanel i{
+margin:0;
+font-size:18px;
+}
+
+/* mobile me get started hide */
+a.nav-btn[href^="tel:"]{
+display:none;
+}
+
+}
+
+</style>
+
+      <div class="d-flex align-items-center">
+        <button
+  class="nav-btn me-2"
+  id="togglePanel"
+  aria-label="Toggle Accessibility Panel"
+  style="padding:10px 22px; border-radius:40px; font-weight:700; border:none; cursor:pointer; display:inline-flex; align-items:center; gap:8px;"
+>
+  <i class="fas fa-universal-access"></i>
+  <span>Accessibility</span>
+</button>
+      </div>
+
+      <div
+        id="accessibilityPanel"
+        class="card shadow-lg"
+        role="dialog"
+        aria-labelledby="accessibilityTitle"
+      >
+        <div class="accessibility-header">
+          <h5 id="accessibilityTitle">Accessibility Assistant</h5>
+
+          <div
+            id="closePanel"
+            role="button"
+            aria-label="Close Accessibility Panel"
+          >
+            <i class="fas fa-times"></i>
+          </div>
+        </div>
+
+        <button
+          class="mb-2 mx-2 btn option-btn1 d-flex align-items-center gap-2 text-center py-2 mt-3"
+          id="resetAccessibility"
+          aria-label="Reset All Accessibility Settings"
+          style="flex-direction: row; height: 60px"
+        >
+          <i class="fas fa-undo icon-bg mb-0"></i>
+
+          <span>Reset All</span>
+        </button>
+
+        <div class="d-grid">
+          <button
+            class="btn option-btn d-flex"
+            id="increaseText"
+            aria-label="Bigger Text"
+          >
+            <i class="fas fa-search-plus"></i> Bigger Text
+          </button>
+
+          <button
+            class="btn option-btn d-flex"
+            id="contrast"
+            aria-label="Dark Mode"
+          >
+            <i class="fas fa-moon"></i> Dark Mode
+          </button>
+
+          <button
+            class="btn option-btn d-flex"
+            id="highlightLinks"
+            aria-label="Highlight Links"
+          >
+            <i class="fas fa-highlighter"></i> Highlight Links
+          </button>
+
+          <button
+            class="btn option-btn d-flex"
+            id="increaseSpacing"
+            aria-label="Line Height"
+          >
+            <i class="fas fa-arrows-alt-v"></i> Line Height
+          </button>
+
+          <button
+            class="btn option-btn d-flex"
+            id="toggleImages"
+            aria-label="Hide Images"
+          >
+            <i class="fas fa-image"></i> Hide Images
+          </button>
+
+          <button
+            class="btn option-btn d-flex"
+            id="letterSpacing"
+            aria-label="Default Spacing"
+          >
+            <i class="fas fa-arrows-alt-h"></i> Default Spacing
+          </button>
+
+          <button
+            class="btn option-btn d-flex"
+            id="screenReader"
+            aria-label="Screen Reader"
+          >
+            <i class="fas fa-volume-up"></i> Screen Reader
+          </button>
+
+          <button
+            class="btn option-btn d-flex"
+            id="toggleTextAlign"
+            aria-label="Text Align"
+          >
+            <i class="fas fa-align-left"></i> Text Align
+          </button>
+
+          <button
+            class="btn option-btn d-flex"
+            id="toggleAnimations"
+            aria-label="Pause Animation"
+          >
+            <i class="fas fa-pause-circle"></i> Pause Animation
+          </button>
+
+          <button
+            class="btn option-btn d-flex"
+            id="saturationControl"
+            aria-label="Saturation"
+          >
+            <i class="fas fa-palette"></i> Saturation
+          </button>
+
+          <button
+            class="btn option-btn d-flex"
+            id="contrastControl"
+            aria-label="Contrast +"
+          >
+            <i class="fas fa-adjust"></i> Contrast +
+          </button>
+        </div>
+      </div>
+
+      <script>
+        // Google Translate init function
+
+        function googleTranslateElementInit() {
+          new google.translate.TranslateElement(
+            {
+              pageLanguage: "en",
+
+              includedLanguages: "en,hi,mr", // Only English, Hindi, Marathi
+
+              layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+
+              autoDisplay: false,
+            },
+            "google_translate_element",
+          );
+        }
+      </script>
+
+      <script src="poc.js"></script>
+    </div>
+
+<a href="tel:+919579557272" class="nav-btn">Get Started</a>
+</div>
+
+<div class="menu-toggle" onclick="toggleMenu()">
+<i class="fas fa-bars"></i>
+</div>
+
+</nav>
+
+
+
+</body>
+</html>
